@@ -1,0 +1,14 @@
+:root {
+  --color-black: #000000;
+  --color-dark-gray: #0A0A0A;
+  --color-navy: #1B2A41;
+  --color-white: #FFFFFF;
+  --color-error: #cf6679;
+  --color-success: #4caf50;
+  --color-danger: #d32f2f;
+  --border-radius: 8px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+}
